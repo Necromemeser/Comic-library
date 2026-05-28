@@ -1,0 +1,1 @@
+Ссылка на видеоролик: https://disk.yandex.ru/i/801APss_V3E2Bg

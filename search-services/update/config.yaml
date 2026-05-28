@@ -1,0 +1,11 @@
+log_level: INFO
+update_address: localhost:81
+words_address: localhost:82
+db_address: localhost:1234
+nats_address: nats://nats:4222
+maxPhraseSize: 4096
+xkcd:
+  url: https://xkcd.com
+  concurrency: 25
+  check_period: 1h
+  timeout: 10s

@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS comic_keywords;
+DROP TABLE IF EXISTS keywords;
+DROP TABLE IF EXISTS comics;

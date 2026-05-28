@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package search;
+
+import "google/protobuf/empty.proto";
+
+option go_package = "yadro.com/course/proto/search";
+
+message SearchRequest {
+  string phrase = 1;
+  int32 limit = 2;
+}
+
+message Comic {
+  int32 id = 1;
+  string url = 2;
+}
+
+message SearchResponse {
+  repeated Comic comics = 1;
+  int32 total = 2;
+}
+
+// Service
+
+service Search {
+  rpc Ping(google.protobuf.Empty) returns (google.protobuf.Empty);
+
+  rpc Search(SearchRequest) returns (SearchResponse);
+  rpc IndexSearch(SearchRequest) returns (SearchResponse);
+}
